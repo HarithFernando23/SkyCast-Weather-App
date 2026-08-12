@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SkyCast professional single-page weather application">
+  <title>SkyCast Weather App</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="Icon.jpg">
+</head>
+
+<body>
+  <div class="background-orb orb-one"></div>
+  <div class="background-orb orb-two"></div>
+
+  <main class="weather-app">
+    <header class="header">
+      <a class="brand" href="#" aria-label="SkyCast home">
+        <span class="brand-icon"><i class="fa-solid fa-cloud-sun"></i></span>
+        <span>
+          <strong>SkyCast</strong>
+          <small>Live Weather</small>
+        </span>
+      </a>
+
+      <form class="search-form" id="searchForm">
+        <label class="search-box" for="cityInput">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input id="cityInput" type="search" placeholder="Search city..." autocomplete="off">
+        </label>
+        <button class="primary-button" id="searchButton" type="submit">
+          <span>Search</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </form>
+    </header>
+
+    <div class="status-message" id="statusMessage" role="status"></div>
+
+    <section class="top-grid">
+      <article class="glass-card current-card">
+        <div class="location-row">
+          <div>
+            <p class="eyebrow"><i class="fa-solid fa-location-dot"></i> Current location</p>
+            <h1 id="cityName">Colombo, Sri Lanka</h1>
+            <p class="muted-text" id="currentDate">Loading date...</p>
+          </div>
+
+          <button class="icon-button" id="refreshButton" type="button" title="Refresh weather">
+            <i class="fa-solid fa-rotate-right"></i>
+          </button>
+        </div>
+
+        <div class="current-weather">
+          <div>
+            <div class="temperature"><span id="temperature">--</span><sup>°C</sup></div>
+            <h2 id="condition">Loading weather...</h2>
+            <p class="muted-text">Feels like <span id="feelsLike">--</span>°C</p>
+          </div>
+
+          <div class="hero-icon" id="mainWeatherIcon">
+            <i class="fa-solid fa-cloud-sun"></i>
+          </div>
+        </div>
+
+        <div class="high-low-row">
+          <span><i class="fa-solid fa-temperature-arrow-up"></i> High <strong id="todayHigh">--°</strong></span>
+          <span><i class="fa-solid fa-temperature-arrow-down"></i> Low <strong id="todayLow">--°</strong></span>
+        </div>
+      </article>
+
+      <article class="glass-card sun-card">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Today</p>
+            <h2>Sun details</h2>
+          </div>
+          <i class="fa-regular fa-sun heading-icon"></i>
+        </div>
+
+        <div class="sun-list">
+          <div class="sun-item">
+            <span class="sun-icon sunrise"><i class="fa-solid fa-sun"></i></span>
+            <div>
+              <small>Sunrise</small>
+              <strong id="sunrise">--:--</strong>
+            </div>
+          </div>
+
+          <div class="sun-line"><span></span></div>
+
+          <div class="sun-item">
+            <span class="sun-icon sunset"><i class="fa-solid fa-moon"></i></span>
+            <div>
+              <small>Sunset</small>
+              <strong id="sunset">--:--</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="timezone-box">
+          <i class="fa-regular fa-clock"></i>
+          <div>
+            <small>Local timezone</small>
+            <strong id="timezone">Asia/Colombo</strong>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="details-grid">
+      <article class="detail-card glass-card">
+        <span class="detail-icon"><i class="fa-solid fa-droplet"></i></span>
+        <div><small>Humidity</small><strong id="humidity">--%</strong></div>
+      </article>
+
+      <article class="detail-card glass-card">
+        <span class="detail-icon"><i class="fa-solid fa-wind"></i></span>
+        <div><small>Wind speed</small><strong id="windSpeed">-- km/h</strong></div>
+      </article>
+
+      <article class="detail-card glass-card">
+        <span class="detail-icon"><i class="fa-solid fa-gauge-high"></i></span>
+        <div><small>Pressure</small><strong id="pressure">-- hPa</strong></div>
+      </article>
+
+      <article class="detail-card glass-card">
+        <span class="detail-icon"><i class="fa-solid fa-eye"></i></span>
+        <div><small>Visibility</small><strong id="visibility">-- km</strong></div>
+      </article>
+    </section>
+
+    <section class="glass-card forecast-section">
+      <div class="section-heading forecast-heading">
+        <div>
+          <p class="eyebrow">Next five days</p>
+          <h2>Weather forecast</h2>
+        </div>
+        <span class="updated-text" id="updatedTime">Updated now</span>
+      </div>
+
+      <div class="forecast-grid" id="forecastGrid">
+        <div class="forecast-skeleton"></div>
+        <div class="forecast-skeleton"></div>
+        <div class="forecast-skeleton"></div>
+        <div class="forecast-skeleton"></div>
+        <div class="forecast-skeleton"></div>
+      </div>
+    </section>
+
+    <footer>
+      <p>
+        Developed by
+        <span><b>Harith Fernando</b></span>
+      </p>
+      Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noreferrer">Open-Meteo</a>
+    </footer>
+  </main>
+
+  <div class="loader-overlay" id="loaderOverlay" aria-hidden="true">
+    <div class="loader"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
