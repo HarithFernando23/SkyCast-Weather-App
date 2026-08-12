@@ -1,21 +1,33 @@
 # 🌤️ SkyCast Weather App
 
-A responsive weather application built with **HTML, CSS, and JavaScript** that provides a simple and user-friendly interface for viewing weather information.
+A responsive and modern weather application built with **HTML, CSS, and JavaScript**. SkyCast provides a clean and user-friendly interface for searching cities and viewing real-time weather information.
+
+## 🌐 Live Demo
+
+👉 **[View SkyCast Weather App](https://harithfernando23.github.io/SkyCast-Weather-App/)**
 
 ## ✨ Features
 
-* 🌤️ Weather information display
-* 📱 Responsive user interface
-* 🎨 Clean and modern design
+* 🔍 Search weather by city
+* 🌡️ Display current temperature
+* 🌤️ Show current weather conditions
+* 🌡️ Display feels-like, high, and low temperatures
+* 💧 Humidity information
+* 💨 Wind speed information
+* 🌡️ Atmospheric pressure
+* 👁️ Visibility information
+* 🌅 Sunrise and sunset details
+* 🕐 Local timezone information
+* 📱 Responsive design for different screen sizes
+* 🎨 Clean and modern user interface
 * ⚡ Interactive functionality using JavaScript
 * 🖼️ Custom application icon
-* 🌐 Built using front-end web technologies
 
 ## 🛠️ Technologies Used
 
 * **HTML5** — Structure and content
-* **CSS3** — Styling and responsive design
-* **JavaScript** — Application logic and interactivity
+* **CSS3** — Styling, layout, and responsive design
+* **JavaScript** — Application logic, API integration, and interactivity
 
 ## 📁 Project Structure
 
@@ -25,26 +37,44 @@ SkyCast-Weather-App/
 ├── index.html
 ├── style.css
 ├── script.js
-└── Icon.jpg
+├── Icon.jpg
+└── README.md
 ```
 
 ## 🚀 Getting Started
 
 ### Run Locally
 
-1. Clone this repository:
+1. Clone the repository:
 
-   ```bash
-   git clone https://github.com/HarithFernando23/SkyCast-Weather-App.git
-   ```
+```bash
+git clone https://github.com/HarithFernando23/SkyCast-Weather-App.git
+```
 
-2. Open the project folder.
+2. Open the project folder:
+
+```bash
+cd SkyCast-Weather-App
+```
 
 3. Open `index.html` in your web browser.
 
+### 🌐 Use Online
+
+You can use the application directly through the live demo:
+
+**https://harithfernando23.github.io/SkyCast-Weather-App/**
+
 ## 🎯 Purpose
 
-This project was developed as a practical web development project to improve my skills in **HTML, CSS, JavaScript, responsive design, and front-end application development**.
+This project was developed as a practical web development project to improve my skills in:
+
+* HTML
+* CSS
+* JavaScript
+* Responsive web design
+* API integration
+* Front-end application development
 
 ## 👨‍💻 Author
 
@@ -52,6 +82,6 @@ This project was developed as a practical web development project to improve my 
 
 Software Engineering Student | Web & Java Developer
 
----
+## ⭐ Support
 
-⭐ If you find this project useful, feel free to explore the repository!
+If you find this project useful or interesting, feel free to ⭐ **star the repository** and explore the project!
